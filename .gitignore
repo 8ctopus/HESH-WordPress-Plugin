@@ -6,3 +6,4 @@ resources
 package-lock.json
 dist/
 .idea/
+*.sublime-workspace
