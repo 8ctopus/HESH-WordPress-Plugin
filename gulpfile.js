@@ -127,7 +127,8 @@ const minifyJS = () => {
 const copyPluginFiles = () => {
 	return gulp.src([
 		'./src/*.php',
-		'./src/readme.txt'
+		'./src/readme.txt',
+		'./src/composer.json'
 	])
 		.pipe(gulp.dest(dist))
 		.pipe(livereload())
