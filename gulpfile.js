@@ -189,7 +189,7 @@ const minify = gulp.parallel(minifyCSS, minifyJS)
 const dev = gulp.series(clean, compile, watch)
 
 const build = gulp.series(clean, compile, minify)
-const packaging = gulp.series(build, removeDevTitle, copyAssets)
+const packaging = gulp.series(build, removeDevTitle/*, copyAssets*/)
 
 gulp.task('compile', compile)
 gulp.task('build', build)
